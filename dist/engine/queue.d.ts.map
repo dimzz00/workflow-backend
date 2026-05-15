@@ -1,0 +1,1 @@
+{"version":3,"file":"queue.d.ts","sourceRoot":"","sources":["../../src/engine/queue.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,EAAE,WAAW,EAAE,MAAM,QAAQ,CAAC;AAW5C,eAAO,MAAM,SAAS,2CAYpB,CAAC;AAEH,eAAO,MAAM,cAAc,2CAUzB,CAAC;AAEH,eAAO,MAAM,eAAe,aAE1B,CAAC;AAEH,eAAO,MAAM,oBAAoB,aAE/B,CAAC;AAEH,wBAAsB,WAAW,IAAI,OAAO,CAAC,IAAI,CAAC,CAOjD"}

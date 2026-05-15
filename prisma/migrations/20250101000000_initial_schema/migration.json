@@ -1,0 +1,35 @@
+{
+  "version": "5.22",
+  "steps": [
+    {
+      "tag": "CreateEnum",
+      "enum": "WorkflowStatus",
+      "values": ["draft", "active", "inactive"]
+    },
+    {
+      "tag": "CreateEnum",
+      "enum": "ExecutionStatus",
+      "values": ["pending", "running", "completed", "failed", "cancelled"]
+    },
+    {
+      "tag": "CreateEnum",
+      "enum": "StepStatus",
+      "values": ["pending", "running", "completed", "failed", "skipped"]
+    },
+    {
+      "tag": "CreateEnum",
+      "enum": "TriggerType",
+      "values": ["manual", "scheduled", "webhook"]
+    },
+    {
+      "tag": "CreateEnum",
+      "enum": "TenantPlan",
+      "values": ["free", "pro", "enterprise"]
+    },
+    {
+      "tag": "CreateEnum",
+      "enum": "MemberRole",
+      "values": ["admin", "editor", "viewer"]
+    }
+  ]
+}

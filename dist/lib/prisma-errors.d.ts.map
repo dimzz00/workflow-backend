@@ -1,0 +1,1 @@
+{"version":3,"file":"prisma-errors.d.ts","sourceRoot":"","sources":["../../src/lib/prisma-errors.ts"],"names":[],"mappings":"AAGA,wBAAgB,iBAAiB,CAAC,KAAK,EAAE,OAAO,GAAG,KAAK,CAuBvD;AAED,wBAAgB,uBAAuB,CAAC,KAAK,EAAE,OAAO,EAAE,MAAM,CAAC,EAAE,MAAM,EAAE,GAAG,OAAO,CASlF"}
